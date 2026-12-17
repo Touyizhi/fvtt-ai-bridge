@@ -1,0 +1,22 @@
+{
+  "id": "fvtt-ai-bridge",
+  "title": "FVTT AI 开发桥接",
+  "description": "通过独立本机连接提供开发诊断、日志和受控运行操作。",
+  "version": "0.3.3",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Touyizhi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "url": "https://github.com/Touyizhi/fvtt-ai-bridge",
+  "manifest": "https://github.com/Touyizhi/fvtt-ai-bridge/releases/latest/download/module.json",
+  "download": "https://github.com/Touyizhi/fvtt-ai-bridge/releases/download/v0.3.3/fvtt-ai-bridge.zip",
+  "license": "https://github.com/Touyizhi/fvtt-ai-bridge/blob/main/LICENSE"
+}

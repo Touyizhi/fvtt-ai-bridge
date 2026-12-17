@@ -1,0 +1,32 @@
+<section style="padding: 12px; overflow-wrap: anywhere;">
+  <h2 data-bridge-phase>{{phase}}</h2>
+  <p role="status" data-bridge-detail>{{detail}}</p>
+  <dl style="display: grid; grid-template-columns: 7em 1fr; gap: 8px;">
+    <dt>当前世界</dt><dd>{{world}}</dd>
+    <dt>当前账号</dt><dd>{{user}}</dd>
+    <dt>操作模式</dt><dd>{{mode}}</dd>
+    <dt>已加载构建</dt><dd>{{loaded}}</dd>
+    <dt>安装构建</dt><dd>{{installed}}</dd>
+  </dl>
+  <p data-bridge-version>{{versionState}}</p>
+  <p>{{versionError}}</p>
+  <h3>画面观察 · {{observationPhase}}</h3>
+  <p data-bridge-observation>{{observationDetail}}</p>
+  {{#if nativeObservation}}
+  <p>采集当前 Foundry 窗口，包含地图、聊天和弹窗。开启一次持续观察；等待超时不停止采集。最小化时暂停，恢复窗口后继续。本机检测不调用 AI。</p>
+  {{else}}
+  <p>请共享当前 FVTT 标签页，包含地图、聊天和弹窗。画面在本机检测，仅在 AI 请求时传回；不会调用其他模型。采集范围以浏览器共享选择为准。</p>
+  {{/if}}
+  <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+    {{#if observationActive}}
+    <button type="button" data-action="stopObservation">停止画面观察</button>
+    {{else}}
+    <button type="button" data-action="startObservation">开始画面观察</button>
+    {{/if}}
+  </div>
+  <footer style="display: flex; gap: 8px;">
+    <button type="button" data-action="reconnect">重新连接</button>
+    <button type="button" data-action="check">重新检查状态与版本</button>
+  </footer>
+  <p style="font-size: .9em;">重新连接不会刷新世界。连接开关、密钥及操作权限仍在模组设置中修改。</p>
+</section>
